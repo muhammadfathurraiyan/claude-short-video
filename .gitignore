@@ -1,0 +1,10 @@
+node_modules/
+out/
+*.log
+.DS_Store
+.env
+
+# regenerable audio intermediates (stems sum to mix; keep mix + cues only)
+audio/stem_*.wav
+__pycache__/
+_cache/
